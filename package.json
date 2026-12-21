@@ -65,7 +65,7 @@
     "sha.js": "^2.4.12",
     "decode-uri-component": "^0.5.0",
     "http-cache-semantics": "^4.2.1",
-    "semver-regex": "^4.0.5",
+    "semver-regex": "^5.0.0",
     "send": "^1.0.0"
   }
 }
