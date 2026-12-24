@@ -8,6 +8,6 @@
     }
   },
   "enabledPlugins": {
-    "typescript@ustekai-skills": true
+    "typescript-standards@ustekai-skills": true
   }
 }
